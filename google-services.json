@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "864021650201",
+    "project_id": "login-auth-99b3d",
+    "storage_bucket": "login-auth-99b3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864021650201:android:023612a579eb7837cb8388",
+        "android_client_info": {
+          "package_name": "com.example.pasarelapagos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgsaH0_MzDwDp6jIAvbLHf0xMPj38nqJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864021650201:android:7e98a8432ab30312cb8388",
+        "android_client_info": {
+          "package_name": "com.pasareladepagos.ecu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgsaH0_MzDwDp6jIAvbLHf0xMPj38nqJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
