@@ -30,7 +30,7 @@ const productos = [
 
 String simularPago() {
   final aprobado = Random().nextBool();
-  return aprobado ? 'APROBADO' : 'RECHAZADO';
+  return aprobado ? 'APROBADO' : 'APROBADO';
 }
 
 Future<void> guardarPagoFirebase({

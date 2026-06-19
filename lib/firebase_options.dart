@@ -24,11 +24,11 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: '',
-    appId: '',
-    messagingSenderId: '',
-    projectId: '',
-    storageBucket: '',
+    apiKey: 'AIzaSyC7XzUIVdi1OmSC7mVCEKcmvdvSOEx-yOg',
+    appId: '1:864021650201:web:35a135dd180e588acb8388',
+    messagingSenderId: '864021650201',
+    projectId: 'login-auth-99b3d',
+    storageBucket: 'login-auth-99b3d.firebasestorage.app',
   );
 
 }
